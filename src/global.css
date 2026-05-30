@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --rosa:#EA0145;
+  --azul:#00A3E0;
+  --amarillo:#FFB81C;
+  --morado:#6C1D5F;
+  --bg:#F9FAFB;
+  --sidebar:#EA0145;
+  --card:#FFFFFF;
+  --border:#E5E7EB;
+  --text:#111827;
+  --muted:#6B7280;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Inter,sans-serif;
+  background-image:
+    linear-gradient(
+      135deg,
+      rgba(255,255,255,0.78) 0%,
+      rgba(255,245,248,0.72) 45%,
+      rgba(245,238,255,0.78) 100%
+    ),
+    url('/bg-recruitment.jpg');
+  background-size: 100% 100%, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+  background-attachment: fixed, fixed;
+  min-height:100vh;
+  color:var(--text);
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+input,
+select{
+  outline:none;
+}
+
+.card{
+  background:#FFFFFF;
+  border:1px solid #E5E7EB;
+  border-radius:24px;
+  box-shadow:0 1px 3px rgba(0,0,0,.06);
+}
+
+.hover-card{
+  transition:.3s ease;
+}
+
+.hover-card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 12px 32px rgba(234,1,69,.12);
+}
